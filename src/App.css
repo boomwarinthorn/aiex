@@ -1,0 +1,40 @@
+.app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app h1 {
+  font-size: 4rem;
+  color: #646cff;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.app p {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+  color: #666;
+}
+
+.app p:last-child {
+  font-size: 1.5rem;
+  color: #61dafb;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.app h1 {
+  animation: bounce 2s infinite;
+}
