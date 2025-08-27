@@ -4,9 +4,21 @@ A modern React application built with Vite, TypeScript, and Tailwind CSS featuri
 
 ## 🌟 Preview
 
+### 🚀 Live Demo
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge&logo=vercel)](https://aiex-kbtg.vercel.app)
+
+> **Note**: The live demo will be available once deployed. For now, you can run it locally using the quick start guide below.
+
+### 📸 Screenshot
 ![KBTG React App](https://via.placeholder.com/800x600/4F46E5/FFFFFF?text=KBTG+React+Application+Preview)
 
 *Beautiful gradient background with interactive datepicker component*
+
+### 🎥 Features Preview
+- 🎨 **Gradient Background**: Smooth blue-to-purple transition
+- 📅 **Interactive Datepicker**: Click to open calendar
+- ✨ **Animations**: Bounce effect on main title
+- 🎯 **Responsive Design**: Works on all devices
 
 ## ✨ Features
 
@@ -72,6 +84,23 @@ npm run preview
 # Run ESLint
 npm run lint
 ```
+
+## 🚀 Deployment
+
+This project can be deployed to various platforms:
+
+### GitHub Pages (Automated)
+The project is automatically deployed to GitHub Pages via GitHub Actions when you push to the main branch.
+
+### Vercel (One-Click Deploy)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/boomwarinthorn/aiex)
+
+### Netlify
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/boomwarinthorn/aiex)
+
+### Manual Deployment
+1. Build the project: `npm run build`
+2. Upload the `dist` folder to your hosting provider
 
 ## 🎯 Project Structure
 
