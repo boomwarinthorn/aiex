@@ -1,13 +1,112 @@
-# React + TypeScript + Vite
+# KBTG React Application 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application built with Vite, TypeScript, and Tailwind CSS featuring a beautiful gradient design and custom datepicker component.
 
-Currently, two official plugins are available:
+## 🌟 Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![KBTG React App](https://via.placeholder.com/800x600/4F46E5/FFFFFF?text=KBTG+React+Application+Preview)
 
-## Expanding the ESLint configuration
+*Beautiful gradient background with interactive datepicker component*
+
+## ✨ Features
+
+- **🎨 Modern Design**: Beautiful blue-to-purple gradient background
+- **📅 Custom Datepicker**: Interactive calendar component converted from Vue to React
+- **⚡ Fast Development**: Built with Vite for lightning-fast HMR
+- **🔷 TypeScript**: Full type safety and better developer experience
+- **🎭 Tailwind CSS**: Utility-first CSS framework for rapid UI development
+- **📱 Responsive**: Works perfectly on all device sizes
+- **🎯 Accessible**: Built with accessibility best practices
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js (version 18 or higher)
+- npm or yarn package manager
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/boomwarinthorn/aiex.git
+   cd aiex
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**
+   ```
+   Navigate to http://localhost:5173/
+   ```
+
+## 🛠️ Tech Stack
+
+| Technology | Description |
+|------------|-------------|
+| ⚛️ **React 19** | Modern JavaScript library for building user interfaces |
+| 🔷 **TypeScript** | Typed superset of JavaScript for better development experience |
+| ⚡ **Vite** | Next-generation frontend build tool with lightning-fast HMR |
+| 🎭 **Tailwind CSS** | Utility-first CSS framework for rapid UI development |
+| 📅 **Custom Components** | Hand-crafted datepicker component with full functionality |
+
+## 📦 Available Scripts
+
+```bash
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Run ESLint
+npm run lint
+```
+
+## 🎯 Project Structure
+
+```
+src/
+├── components/
+│   └── Datepicker.tsx    # Custom datepicker component
+├── App.tsx               # Main application component
+├── App.css              # Application styles
+├── index.css            # Global styles with Tailwind imports
+└── main.tsx             # Application entry point
+```
+
+## 🌈 Component Features
+
+### Datepicker Component
+- ✅ Month and year navigation
+- ✅ Interactive calendar grid
+- ✅ Date selection with visual feedback
+- ✅ Click outside to close functionality
+- ✅ Hover effects and smooth transitions
+- ✅ TypeScript support with proper interfaces
+- ✅ Fully responsive design
+
+## 🎨 Design Highlights
+
+- **Gradient Background**: Stunning blue-to-purple gradient
+- **Typography**: Large, bold text with bounce animation
+- **Interactive Elements**: Smooth hover transitions
+- **Modern UI**: Clean, minimal design with proper spacing
+- **Color Scheme**: Professional blue theme with high contrast
+
+## 🔧 Development
+
+### Expanding the ESLint configuration
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
@@ -17,37 +116,39 @@ export default tseslint.config([
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
       ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
       ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
       ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
     ],
     languageOptions: {
       parserOptions: {
         project: ['./tsconfig.node.json', './tsconfig.app.json'],
         tsconfigRootDir: import.meta.dirname,
       },
-      // other options...
     },
   },
 ])
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📝 License
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+This project is open source and available under the [MIT License](LICENSE).
 
-export default tseslint.config([
-  globalIgnores(['dist']),
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/boomwarinthorn/aiex/issues).
+
+## 🙏 Acknowledgments
+
+- Built with [Vite](https://vitejs.dev/)
+- Styled with [Tailwind CSS](https://tailwindcss.com/)
+- Icons from [Heroicons](https://heroicons.com/)
+
+---
+
+<div align="center">
+  <strong>Made with ❤️ for KBTG</strong>
+</div>
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
